@@ -42,6 +42,8 @@ rbs.addRule(
 sim.end()
 ```
 
+More about [Rules](https://github.com/dainiuskreivenas/rbs/wiki/Rules)
+
 # First Fact
 
 After the rule line, add a Fact:
@@ -51,6 +53,8 @@ rbs.addFact(("banana",))
 ```
 
 At this point the system should be able to scaffold the rules and facts to neurons.
+
+More about [Facts](https://github.com/dainiuskreivenas/rbs/wiki/Facts)
 
 # Run
 
