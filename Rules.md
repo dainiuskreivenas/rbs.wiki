@@ -63,4 +63,10 @@ Test Condtions Example:
 
 Similary, the attribute values in the Assert statements can be calculated values:
 
-("assert, ("factName", (("+",2,2),"Attribute2"))) - will assert a fact: ("factName", (4,"Attribute"))
+### Example
+
+Operation:
+
+`("assert, ("factName", (("+",2,2),"Attribute2")))`
+
+Will assert a fact: ("factName", (4,"Attribute"))
