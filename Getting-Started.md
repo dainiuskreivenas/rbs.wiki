@@ -9,16 +9,21 @@ The required dependencies are:
 
 Add new file 'firstRule.py' to the root directory
 
-`# if using SpyNNaker8:
+```
+# if using SpyNNaker8:
 import pyNN.spiNNaker as sim
 # if using Nest:
 import pyNN.nest as sim
 from rbs import RBS
+
 # required for the pyNN simluation to work
 sim.setup(timestep=1.0,min_delay=1.0,max_delay=1.0)
+
 var rbs = RBS()
+
 # required to clean up the simulation
-sim.end()`
+sim.end()
+```
 
 # First Fact
 
