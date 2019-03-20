@@ -14,6 +14,8 @@ Add new file 'firstRule.py' to the root directory
 import pyNN.spiNNaker as sim
 # if using Nest:
 import pyNN.nest as sim
+# IMPORTANT: only one of the above can be imported.
+
 from rbs import RBS
 
 # required for the pyNN simluation to work
