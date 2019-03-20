@@ -1,11 +1,11 @@
-# Installation
+## Installation
 
 The required dependencies are:
 1. [pyNN](http://neuralensemble.org/docs/PyNN/installation.html)
 2. [Nest](https://nest-simulator.readthedocs.io/en/latest/installation/index.html) or [SpyNNaker8](http://spinnakermanchester.github.io/spynnaker/3.0.0/PyNNOnSpinnakerInstall.html)
 3. Clone the Repository
 
-# Add First Rule
+## Add First Rule
 
 Add new file 'firstRule.py' to the root directory
 
@@ -44,7 +44,7 @@ sim.end()
 
 More about [Rules](https://github.com/dainiuskreivenas/rbs/wiki/Rules)
 
-# First Fact
+## First Fact
 
 After the rule line, add a Fact:
 
@@ -56,7 +56,7 @@ At this point the system should be able to scaffold the rules and facts to neuro
 
 More about [Facts](https://github.com/dainiuskreivenas/rbs/wiki/Facts)
 
-# Run
+## Run
 
 Finally lets add the following lines of code after adding the Fact
 
