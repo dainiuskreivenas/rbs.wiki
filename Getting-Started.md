@@ -9,9 +9,7 @@ The required dependencies are:
 
 Add new file 'firstRule.py' to the root directory
 
-`from rbs import RBS
-
-`
+`from rbs import RBS`
 
 
 
