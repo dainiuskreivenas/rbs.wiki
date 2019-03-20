@@ -42,4 +42,26 @@ sim.end()
 
 # First Fact
 
+After the rule line, add a Fact:
+
+```
+rbs.addFact(("banana",))
+```
+
+At this point the system should be able to scaffold the rules and facts to neurons.
+
 # Run
+
+Finally lets add the following lines of code after adding the Fact
+
+```
+# This will run the simulation from 500ms simulated time.
+sim.run(500)
+
+# This will print all the neuron spike times in a list (e.g. '1 6ms' - 1st Neuron spiked at 6ms)
+rbs.printSpikes()
+```
+After this just run the python file.
+
+
+
