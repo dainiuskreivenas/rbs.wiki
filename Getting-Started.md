@@ -21,6 +21,21 @@ sim.setup(timestep=1.0,min_delay=1.0,max_delay=1.0)
 
 var rbs = RBS()
 
+rbs.addRule(
+   (
+      "grab-fruit",
+      (
+         [
+            (True, "monkey-can-reach", ("banana",), "a")
+         ],
+         [
+            ("assert", ("monkey-has", ("banana",))),
+            ("retract", "a")
+         ]
+      )
+   )
+)
+
 # required to clean up the simulation
 sim.end()
 ```
