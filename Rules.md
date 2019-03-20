@@ -1,3 +1,5 @@
+## Syntax
+
 Rules are consturcted in the following sytanx:
 
 '("{name}",({conditions},{operations}))'
@@ -25,8 +27,7 @@ Rules are consturcted in the following sytanx:
             - "?var" - will use a value found in preconditions
     - retract - turns off state, syntax ("retract","{binding}")
         - {binding} - name of the condition that matches the fact (see above)
-
-#Operations
+## Operations
 
 +,-,/,* Operations can be perfomed in Test conditions and Asserting new items.
 
