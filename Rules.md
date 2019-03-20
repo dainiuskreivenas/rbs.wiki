@@ -32,8 +32,16 @@ Rules are consturcted in the following sytanx:
 
 ```
 (
-"
-"
+   "grab-fruit",
+   (
+      [
+         (True, "monkey-can-reach", ("banana",), "a")
+      ],
+      [
+         ("assert", ("monkey-has", ("banana",))),
+         ("retract", "a")
+      ]
+   )
 )
 ```
 
