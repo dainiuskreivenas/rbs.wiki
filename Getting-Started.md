@@ -61,7 +61,7 @@ More about [Facts](https://github.com/dainiuskreivenas/rbs/wiki/Facts)
 Finally lets add the following lines of code after adding the Fact
 
 ```
-# This will run the simulation from 500ms simulated time.
+# This will run the simulation for 500ms simulated time.
 sim.run(500)
 
 # This will print all the neuron spike times in a list (e.g. '1 6ms' - 1st Neuron spiked at 6ms)
