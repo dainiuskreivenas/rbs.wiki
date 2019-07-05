@@ -43,6 +43,7 @@ rbs.addRule(
 ```
 
 More about [Rules](https://github.com/dainiuskreivenas/rbs/wiki/Rules)
+
 More about [Rule Based System](https://github.com/dainiuskreivenas/rbs/wiki/Rule-Based-system)
 
 ## First Fact
