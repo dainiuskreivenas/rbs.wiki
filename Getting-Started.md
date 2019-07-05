@@ -39,9 +39,6 @@ rbs.addRule(
       )
    )
 )
-
-# required to clean up the simulation
-sim.end()
 ```
 
 More about [Rules](https://github.com/dainiuskreivenas/rbs/wiki/Rules)
@@ -68,6 +65,9 @@ sim.run(simulationTime)
 
 # This will print all the neuron spike times in a list (e.g. '1 6ms' - 1st Neuron spiked at 6ms)
 rbs.printSpikes()
+
+# required to clean up the simulation
+sim.end()
 ```
 After this just run the python file.
 
