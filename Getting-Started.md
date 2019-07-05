@@ -16,12 +16,14 @@ import pyNN.spiNNaker as sim
 import pyNN.nest as sim
 # IMPORTANT: only one of the above can be imported.
 
-from rbs import RBS
+from rbs.rbs import RuleBasedSystem
 
 # required for the pyNN simluation to work
 sim.setup(timestep=1.0,min_delay=1.0,max_delay=1.0)
 
-var rbs = RBS()
+simulationTime = 100
+
+var rbs = RuleBasedSystem(sim, "nest").build(simulationTime)
 
 rbs.addRule(
    (
@@ -62,7 +64,7 @@ Finally lets add the following lines of code after adding the Fact
 
 ```
 # This will run the simulation for 500ms simulated time.
-sim.run(500)
+sim.run(simulationTime)
 
 # This will print all the neuron spike times in a list (e.g. '1 6ms' - 1st Neuron spiked at 6ms)
 rbs.printSpikes()
