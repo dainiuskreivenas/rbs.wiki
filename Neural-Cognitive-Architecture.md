@@ -9,7 +9,7 @@ from rbs import *
 
 neal = NealCoverFunctions("nest", sim)
 fsa = FSAHelperFunctions("nest", sim, neal)
-narc = NeuralCognitiveArchitectureBuilder(sim, "nest", fsa, neal).build()
+narc = NeuralCognitiveArchitectureBuilder("nest", sim, fsa, neal).build()
 ```
 
 ### useBasesFile(basesFile)
