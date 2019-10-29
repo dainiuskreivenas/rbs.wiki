@@ -23,8 +23,7 @@ Rules are consturcted in the following sytanx:
     - retract - turns off state, syntax ("retract","{binding}")
         - {binding} - name of the condition that matches the fact (see above)
 
-### Example
-
+Example:
 ```
 (
    "grab-fruit",
@@ -37,6 +36,7 @@ Rules are consturcted in the following sytanx:
    ]
 )
 ```
+
 ## Operations
 
 +,-,/,* Operations can be perfomed in Test conditions and Asserting new items.
@@ -56,6 +56,9 @@ Test conditions perform checks against values or rule variables.
    - {leftValue} - left value of the test operation
    - {rightValue} - right value of the test operation
 
+Example:
+`("Test", ("<", 1, 2))`
+
 Similary, the attribute values in the Assert statements can be calculated values:
 
 ("Test",({operator},({calcOperator}, {leftValue}, {rightValue1}),{rightValue2})) - this will pass as True
@@ -66,6 +69,9 @@ Similary, the attribute values in the Assert statements can be calculated values
     - {leftValue} - left value of calculation
     - {rightValue} - right value of calculation
 - {rightValue2} - right value of Test Operation
+
+Example:
+`("Test", ("<", ("-", 2, 1), 2))`
 
 ## Bases
 [TODO]
