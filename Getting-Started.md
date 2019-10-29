@@ -25,8 +25,7 @@ simulationTime = 100
 
 neal = NealCoverFunctions("nest", sim)
 fsa = FSAHelperFunctions("nest", sim, neal)
-
-narcBuilder = NeuralCognitiveArchitectureBuilder(sim, "nest", fsa, neal)
+narcBuilder = NeuralCognitiveArchitectureBuilder("nest", sim, fsa, neal)
 narc = narcBuilder.build()
 
 narc.addRule(
