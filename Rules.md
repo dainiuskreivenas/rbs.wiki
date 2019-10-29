@@ -68,3 +68,9 @@ Operation:
 `("assert, ("factName", (("+",2,2),"Attribute2")))`
 
 Will assert a fact: ("factName", (4,"Attribute"))
+
+## Bases
+[TODO]
+
+## Relationships
+[TODO]
