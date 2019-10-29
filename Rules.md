@@ -61,7 +61,7 @@ Example:
 
 Similary, the attribute values in the Assert statements can be calculated values:
 
-("Test",({operator},({calcOperator}, {leftValue}, {rightValue1}),{rightValue2})) - this will pass as True
+("Test",({operator},({calcOperator}, {leftValue}, {rightValue1}),{rightValue2}))
 
 - {operator} - <,>,=,<>
 - ({calcOperator}, {leftValue}, {rigthValue}) - left value of Test operation
