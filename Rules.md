@@ -2,7 +2,7 @@
 
 Rules are consturcted in the following sytanx:
 
-'("{name}",({conditions},{operations}))'
+'("{name}", {conditions}, {operations})'
 
 - {name} - is the name of the rule
 - {conditions} - is an array of conditions for the rule:
@@ -33,15 +33,13 @@ Rules are consturcted in the following sytanx:
 ```
 (
    "grab-fruit",
-   (
-      [
-         (True, "monkey-can-reach", ("banana",), "a")
-      ],
-      [
-         ("assert", ("monkey-has", ("banana",))),
-         ("retract", "a")
-      ]
-   )
+   [
+      (True, "monkey-can-reach", ("banana",), "a")
+   ],
+   [
+      ("assert", ("monkey-has", ("banana",))),
+      ("retract", "a")
+   ]
 )
 ```
 
