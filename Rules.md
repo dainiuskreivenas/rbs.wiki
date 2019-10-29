@@ -14,11 +14,6 @@ Rules are consturcted in the following sytanx:
             - "?" - symbol matches any value
             - "?var" - matches any value, keeps it for operations under the same name
         - {binding} - used for retractions to specify which fact to retract (see below)
-    - contions can be Tests:
-        - ("Test", ({operator},{leftValue},{rightValue}))
-            - {operator} - <,>,=,<>
-            - {leftValue} - left value of the test operation
-            - {rightValue} - right value of the test operation
 - {operations} - there 2 different operations:
     - assert - turns on state, syntax: ("assert",("{name}",{properties})):
         - {name} - name of the fact group
@@ -42,13 +37,26 @@ Rules are consturcted in the following sytanx:
    ]
 )
 ```
-
-
 ## Operations
 
 +,-,/,* Operations can be perfomed in Test conditions and Asserting new items.
 
-Test Condtions Example:
+Operation:
+
+`("assert, ("factName", (("+",2,2),"Attribute2")))`
+
+Will assert a fact: ("factName", (4,"Attribute"))
+
+## Test Conditions
+
+Test conditions perform checks against values or rule variables.
+
+("Test", ({operator},{leftValue},{rightValue}))
+   - {operator} - <,>,=,<>
+   - {leftValue} - left value of the test operation
+   - {rightValue} - right value of the test operation
+
+Similary, the attribute values in the Assert statements can be calculated values:
 
 ("Test",({operator},({calcOperator}, {leftValue}, {rightValue1}),{rightValue2})) - this will pass as True
 
@@ -58,16 +66,6 @@ Test Condtions Example:
     - {leftValue} - left value of calculation
     - {rightValue} - right value of calculation
 - {rightValue2} - right value of Test Operation
-
-Similary, the attribute values in the Assert statements can be calculated values:
-
-### Example
-
-Operation:
-
-`("assert, ("factName", (("+",2,2),"Attribute2")))`
-
-Will assert a fact: ("factName", (4,"Attribute"))
 
 ## Bases
 [TODO]
