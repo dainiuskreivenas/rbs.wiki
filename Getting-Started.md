@@ -3,7 +3,6 @@
 The required dependencies are:
 1. [pyNN](http://neuralensemble.org/docs/PyNN/installation.html)
 2. [Nest](https://nest-simulator.readthedocs.io/en/latest/installation/index.html) or [SpyNNaker8](http://spinnakermanchester.github.io/spynnaker/3.0.0/PyNNOnSpinnakerInstall.html)
-3. [dill](https://pypi.org/project/dill/)
 3. Clone the Repository
 
 ## Add First Rule
@@ -17,28 +16,28 @@ import pyNN.spiNNaker as sim
 import pyNN.nest as sim
 # IMPORTANT: only one of the above can be imported.
 
-from rbs.rbs import RuleBasedSystem
+from rbs import *
 
 # required for the pyNN simluation to work
 sim.setup(timestep=1.0,min_delay=1.0,max_delay=1.0)
 
 simulationTime = 100
 
-var rbs = RuleBasedSystem(sim, "nest").build(simulationTime)
+neal = NealCoverFunctions("nest", sim)
+fsa = FSAHelperFunctions("nest", sim, neal)
 
-rbs.addRule(
-   (
-      "grab-fruit",
-      (
-         [
-            (True, "monkey-can-reach", ("banana",), "a")
-         ],
-         [
-            ("assert", ("monkey-has", ("banana",))),
-            ("retract", "a")
-         ]
-      )
-   )
+narcBuilder = NeuralCognitiveArchitectureBuilder(sim, "nest", fsa, neal)
+narc = narcBuilder.build()
+
+narc.addRule(
+   "grab-fruit",
+   [
+      (True, "monkey-can-reach", ("banana",), "a")
+   ],
+   [
+      ("assert", ("monkey-has", ("banana",))),
+      ("retract", "a")
+   ]
 )
 ```
 
@@ -51,7 +50,7 @@ More about [Rule Based System](https://github.com/dainiuskreivenas/rbs/wiki/Rule
 After the rule line, add a Fact:
 
 ```
-rbs.addFact(("monkey-can-reach", ("banana",)))
+narc.addFact("monkey-can-reach", ("banana",))
 ```
 
 At this point the system should be able to scaffold the rules and facts to neurons.
@@ -63,6 +62,9 @@ More about [Facts](https://github.com/dainiuskreivenas/rbs/wiki/Facts)
 Finally lets add the following lines of code after adding the Fact
 
 ```
+# This will apply necessary synapses for the simulation to run.
+neal.nealApplyProjections()
+
 # This will run the simulation for 500ms simulated time.
 sim.run(simulationTime)
 
