@@ -72,5 +72,11 @@ Will assert a fact: ("factName", (4,"Attribute"))
 ## Bases
 [TODO]
 
+## Properties
+[TODO]
+
 ## Relationships
+[TODO]
+
+## Associations
 [TODO]
