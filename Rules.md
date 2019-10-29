@@ -51,17 +51,17 @@ Will assert a fact: ("factName", (4,"Attribute"))
 
 Test conditions perform checks against values or rule variables.
 
-("Test", ({operator},{leftValue},{rightValue}))
+("test", ({operator},{leftValue},{rightValue}))
    - {operator} - <,>,=,<>
    - {leftValue} - left value of the test operation
    - {rightValue} - right value of the test operation
 
 Example:
-`("Test", ("<", 1, 2))`
+`("test", ("<", 1, 2))`
 
 Similary, the attribute values in the Assert statements can be calculated values:
 
-("Test",({operator},({calcOperator}, {leftValue}, {rightValue1}),{rightValue2}))
+("test",({operator},({calcOperator}, {leftValue}, {rightValue1}),{rightValue2}))
 
 - {operator} - <,>,=,<>
 - ({calcOperator}, {leftValue}, {rigthValue}) - left value of Test operation
@@ -71,7 +71,7 @@ Similary, the attribute values in the Assert statements can be calculated values
 - {rightValue2} - right value of Test Operation
 
 Example:
-`("Test", ("<", ("-", 2, 1), 2))`
+`("test", ("<", ("-", 2, 1), 2))`
 
 ## Bases
 [TODO]
