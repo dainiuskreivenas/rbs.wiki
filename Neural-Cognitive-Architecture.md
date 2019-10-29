@@ -13,9 +13,9 @@ narc = NeuralCognitiveArchitectureBuilder(sim, "nest", fsa, neal).build()
 ```
 
 ### useBasesFile(basesFile)
-Loads IsA rules from a base file. 
+Generates hierarchical neural topology and provides ability to interact with them using rules.
 ```
-rbs = NeuralCognitiveArchitectureBuilder(sim, "nest", fsa, neal).useBasesFile("bases").build()
+NeuralCognitiveArchitectureBuilder(sim, "nest", fsa, neal).useBasesFile("bases").build()
 ```
 Bases File example:
 ```
@@ -31,4 +31,25 @@ bird isA animal
 mammal isA animal
 @@@@@@@
 ```
-
+### useRelationshipsFiles(propertiesFile, relationshipsFile, associationsFile)
+Generates relationship neural topology and provides ability to interact with them using rules. This only works if Bases have been applied as well.
+```
+narcBuilder = NeuralCognitiveArchitectureBuilder(sim, "nest", fsa, neal)
+narcBuilder.useRelationshipsFiles("props", "rels", "assocs")
+narc = narcBuilder.build()
+```
+Properties File Example: 
+```
+food
+@@@@@@@
+```
+Relationships File Example:
+```
+eats
+@@@@@@@
+```
+Associations File Example:
+```
+canary eats food
+@@@@@@@
+```
