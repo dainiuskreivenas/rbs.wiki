@@ -9,4 +9,4 @@ Facts are constructed in the following syntax:
 
 ### Example
 
-`("Fruit", ("banana", 0))`
+`narc.addFact("Fruit", ("banana", 0))`
