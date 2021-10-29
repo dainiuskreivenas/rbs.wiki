@@ -68,7 +68,7 @@ neal.nealApplyProjections()
 sim.run(simulationTime)
 
 # This will print all the neuron spike times in a list (e.g. '1 6ms' - 1st Neuron spiked at 6ms)
-rbs.printSpikes()
+narc.printSpikes()
 
 # required to clean up the simulation
 sim.end()
